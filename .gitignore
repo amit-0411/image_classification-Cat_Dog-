@@ -1,0 +1,29 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Image datasets
+dataset/
+raw_dataset/
+*.jpg
+*.jpeg
+*.png
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code local settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Dataset archive files
+*.zip
+*.rar
+*.7z
